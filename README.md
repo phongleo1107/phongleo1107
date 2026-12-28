@@ -13,7 +13,6 @@ I am looking for an internship or entry-level role in software security or secur
 | AES-256 end-to-end encrypted web messenger (React, FastAPI, PostgreSQL, Docker) | <a href="https://github.com/phongleo1107/copland-rte">CoplandRTE Messenger</a> |
 | Interactive dependency graph for JavaScript and TypeScript repositories | <a href="https://github.com/phongleo1107/Codebase-2D">Codebase-2D</a> |
 | Real-time online auction platform in Java 17 with a JavaFX client, TCP socket server, and MySQL persistence via JDBC | <a href="https://github.com/phongleo1107/auction-system">Auction System</a> |
-| Notes and walkthroughs from the PortSwigger web security path | <a href="https://github.com/phongleo1107/websec-appsec-notes">Web Security Academy writeups</a> |
 
 ## Tools
 ### Security
