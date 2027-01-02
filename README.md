@@ -1,6 +1,5 @@
 # Hello, I'm Leon (Lê Hải Phong)
 <a href="https://linkedin.com/in/phong-leon"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/phongleo1107"><img src="https://img.shields.io/badge/-GitHub-181717?&style=for-the-badge&logo=github&logoColor=white" /></a>
 
 I'm a second-year Computer Engineering student with a particular interest in software engineering and cybersecurity, focused on how software is built and how it's protected.
 
